@@ -1,0 +1,5 @@
+numpy
+scipy
+matplotlib
+rosbags==0.11.11
+evo==1.38.3
