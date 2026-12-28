@@ -2,7 +2,6 @@
 # Usage: run.sh fastlio|kiss|kiss_nodeskew BAG [rate]
 set -eo pipefail
 set -m
-set -m
 METHOD=$1; BAG=$(realpath "$2"); RATE=${3:-1.0}
 ROOT=$(cd "$(dirname "$0")/.." && pwd); OUT=$ROOT/results
 mkdir -p "$OUT"
