@@ -1,0 +1,8 @@
+Ubuntu 22.04.5 LTS
+6.18.58.1-microsoft-standard-WSL2
+CPU(s):                                  12
+Model name:                              Intel(R) Core(TM) 7 150U
+               total        used        free      shared  buff/cache   available
+Mem:           7.6Gi       468Mi       716Mi       4.0Mi       6.5Gi       7.0Gi
+747c:00:00.0 3D controller: Microsoft Corporation Device 008e
+ROS_DISTRO=humble

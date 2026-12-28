@@ -1,0 +1,33 @@
+[INFO] [launch]: All log files can be found below /home/semhal/.ros/log/2026-12-28-13-58-17-816035-DESKTOP-FA90883-9004
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [kiss_icp_node-1]: process started with pid [9017]
+[INFO] [rviz2-2]: process started with pid [9019]
+[kiss_icp_node-1] [INFO] [1798455497.978781613] [kiss_icp_node]: Initializing parameters
+[kiss_icp_node-1] [INFO] [1798455497.978987267] [kiss_icp_node]: 	Base frame: 
+[kiss_icp_node-1] [INFO] [1798455497.979003725] [kiss_icp_node]: 	LiDAR odometry frame: odom_lidar
+[kiss_icp_node-1] [INFO] [1798455497.979016692] [kiss_icp_node]: 	Publish odometry transform: 1
+[kiss_icp_node-1] [INFO] [1798455497.979025478] [kiss_icp_node]: 	Invert odometry transform: 1
+[kiss_icp_node-1] [INFO] [1798455497.979033289] [kiss_icp_node]: 	Publish debug clouds: 1
+[kiss_icp_node-1] [INFO] [1798455497.979041378] [kiss_icp_node]: 	Position covariance: 0.10
+[kiss_icp_node-1] [INFO] [1798455497.979132080] [kiss_icp_node]: 	Orientation covariance: 0.10
+[kiss_icp_node-1] [INFO] [1798455497.979144888] [kiss_icp_node]: 	Max range: 100.00
+[kiss_icp_node-1] [INFO] [1798455497.979154636] [kiss_icp_node]: 	Min range: 2.00
+[kiss_icp_node-1] [INFO] [1798455497.979162541] [kiss_icp_node]: 	Deskew: 1
+[kiss_icp_node-1] [INFO] [1798455497.979170972] [kiss_icp_node]: 	Voxel size: 1.00
+[kiss_icp_node-1] [INFO] [1798455497.979180500] [kiss_icp_node]: 	Max points per voxel: 20
+[kiss_icp_node-1] [INFO] [1798455497.979193112] [kiss_icp_node]: 	Initial threshold: 2.00
+[kiss_icp_node-1] [INFO] [1798455497.979201702] [kiss_icp_node]: 	Min motion threshold: 0.10
+[kiss_icp_node-1] [INFO] [1798455497.979210466] [kiss_icp_node]: 	Max number of iterations: 500
+[kiss_icp_node-1] [INFO] [1798455497.979218541] [kiss_icp_node]: 	Convergence criterion: 0.00
+[kiss_icp_node-1] [INFO] [1798455497.979227234] [kiss_icp_node]: 	Max number of threads: 0
+[kiss_icp_node-1] [INFO] [1798455498.007382841] [kiss_icp_node]: KISS-ICP ROS 2 odometry node initialized
+[rviz2-2] [INFO] [1798455500.415833918] [rviz2]: Stereo is NOT SUPPORTED
+[rviz2-2] [INFO] [1798455500.415997628] [rviz2]: OpenGl version: 4.1 (GLSL 4.1)
+[rviz2-2] [INFO] [1798455500.576840768] [rviz2]: Stereo is NOT SUPPORTED
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[INFO] [rviz2-2]: sending signal 'SIGINT' to process[rviz2-2]
+[INFO] [kiss_icp_node-1]: sending signal 'SIGINT' to process[kiss_icp_node-1]
+[rviz2-2] [INFO] [1798457633.387996255] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[kiss_icp_node-1] [INFO] [1798457633.391495544] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [kiss_icp_node-1]: process has finished cleanly [pid 9017]
+[INFO] [rviz2-2]: process has finished cleanly [pid 9019]

@@ -32,3 +32,12 @@ and the terminal visible. Show the start, a turn, and the final trajectory for e
 
 ## Record your environment
     ./scripts/system_info.sh | tee results/system_info.txt
+
+## Notes from the reported runs (Ubuntu 22.04 on WSL2)
+Install the Python tools in a virtual environment (used instead of the pip line above):
+
+    python3 -m venv ~/lo_venv && ~/lo_venv/bin/pip install -r requirements.txt
+
+Activate it only for conversion and evaluation: `source ~/lo_venv/bin/activate`.
+The second KISS-ICP run used half speed: `./scripts/run.sh kiss data/nclt_0110 0.5`.
+Rename each `results/bag_kiss` (to `bag_kiss_rate10`, `bag_kiss_rate05`) before the next run.

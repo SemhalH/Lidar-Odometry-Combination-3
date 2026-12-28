@@ -1,0 +1,10 @@
+stdin is not a terminal device. Keyboard handling disabled.[INFO] [1798455497.921242230] [rosbag2_recorder]: Press SPACE for pausing/resuming
+[INFO] [1798455497.929035191] [rosbag2_storage]: Opened database '/home/semhal/Lidar-Odometry-Combination-3/results/bag_kiss/bag_kiss_0.db3' for READ_WRITE.
+[INFO] [1798455497.932181064] [rosbag2_recorder]: Listening for topics...
+[INFO] [1798455497.932330721] [rosbag2_recorder]: Event publisher thread: Starting
+[INFO] [1798455497.932554913] [rosbag2_recorder]: Recording...
+[INFO] [1798455498.036200836] [rosbag2_recorder]: Subscribed to topic '/kiss/odometry'
+[INFO] [1798455498.036287408] [rosbag2_recorder]: All requested topics are subscribed. Stopping discovery...
+[INFO] [1798457633.214859987] [rosbag2_cpp]: Writing remaining messages from cache to the bag. It may take a while
+[INFO] [1798457633.273666403] [rosbag2_recorder]: Event publisher thread: Exiting
+[INFO] [1798457633.277380417] [rosbag2_recorder]: Recording stopped
